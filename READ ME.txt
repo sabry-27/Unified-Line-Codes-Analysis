@@ -1,0 +1,16 @@
+The ZIP File contains:
+------------------------------------------------------------------------------------------------------------------------------------
+1-PDF Report for our work and the results of each line code (without MATLAB codes)
+
+
+------------------------------------------------------------------------------------------------------------------------------------
+2-codes (Folder): contains the MATLAB codes of each line code + the functions we used is at the last of the codes
+
+
+
+steps to open the code:
+	1-douple click on the (.m) file
+	2-automatically MATLAB script will be opened
+	3-click RUN (F5)
+
+------------------------------------------------------------------------------------------------------------------------------------
